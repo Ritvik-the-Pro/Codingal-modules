@@ -3,9 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>My first web page
-<body>
-    My name is Ritvik and Im 13 years old, my favorite sport is football and favorite food is mac and cheese, my hobby is playing chess and cycling. Im a very active child and loves interacting with others
+    <title>Doctor appointment</title>
+</head>
+<body><h1>
+    Doctors appointment
+</h1>
+<p>
+    Fill the form to book your appointment
+</p>
+<form>
+    <fieldset>
+        <legend>
+            personal details
+        </legend>
+        <label>
+            name
+        </label>
+        <input type="text">
+        <label>
+            patient id
+        </label>
+        <input type="password">
+        <label>
+            date
+        </label>
+        <input type="date">
+    </fieldset>
+    <fieldset>
+        <legend>
+            your visit
+        </legend>
+        <label>
+            Choose your Doctors
+        </label>
+        <select>
+            <option>
+                Dr.Jhatka
+            </option>
+            <option>
+                Dr.Paralyzed abnormal
+            </option>
+            <option>
+                Dr.Mischevious
+            </option>
+        </select>
+        <label>
+           reason for visit 
+        </label>
+        <input type="radio">Fever
+        <input type="radio">Cancer
+        <input type="radio">Heart attack
+        <input type="radio">Kidney stone
+        <label>
+            Any notes for doctor🤡
+        </label>
+        <textarea placeholder="Anything that the doctor might know or should know"></textarea>
+    </fieldset>
+    <fieldset>
+        <legend>
+            Visiting days
+        </legend>
+        <input type="checkbox">Tuesday
+        <input type="checkbox">Thursday
+        <input type="checkbox">Saturday
+    </fieldset>
+    <input type="submit" value="book my appointment🐙">
+</form>
 </body>
 </html>
+<!-- html form is a special section on a webpage that collects information from the user visiting it.
+ the input tag is used mostly in the form, it creates a field where user can create or make a choice, it has a type attribute which tells the browser what kind of input field it to show. For example: Text, password, checkbox, date, radio.
+ the label tag adds a visible name next to the form field such that the user knows what to type in the box
+ the button tag creates a clickable button on the page
+ the fieldset tag group the form field into a visible box 
+ the Ronaldo tag writes the heading tag at the top of the box
+ the select tag creates a dropdown list, between the select tag we use the option tag for each choice that the user can pick
+ the text area tag creaes a resizable textbox on a form where user can write multiple lines of text -->
